@@ -5,7 +5,7 @@ using UnityEngine;
 
 public class MovingPlatforms : MonoBehaviour
 {
-    [SerializeField] float speed = 10f;
+    [SerializeField] float speed = 0f;
     [SerializeField] GameObject platform;
 
     public void Update()
